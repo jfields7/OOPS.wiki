@@ -1,3 +1,26 @@
+# Assumptions of Knowledge
+OOPS is really intended for beginners in scientific computing, but everyone comes in with a slightly different level of experience. Therefore, it's worthwhile to take a moment to mention what OOPS does and doesn't assume someone knows about C++ and numerical methods.
+**C++ and Object-Oriented Programming:**
+* Must Know:
+  * Pointers and References
+  * Classes
+  * Inheritance/Polymorphism
+  * Input and output with the Standard Template Library
+* Helpful to Know:
+  * Template classes
+  * Basic data structures in the Standard Template Library (especially std::map, std::set, std::vector, and std::array)
+  * Smart pointers in the Standard Template Library
+
+**Numerical Methods:**
+* Must Know:
+  * What a differential equation is and what it means
+  * How to reduce the order of ODEs and PDEs into a system of lower order ODEs and PDEs
+  * Finite-difference methods for boundary-value problems
+* Helpful to Know:
+  * How to solve simple differential equations analytically (ODEs and PDEs)
+  * Integration methods for initial-value problems
+  * Some numerical analysis
+
 # Setup
 OOPS was designed to be as simple to install as possible. Nevertheless, there are a few system requirements:
 * CMake 3.0 or later
