@@ -42,3 +42,14 @@ Because of CMake, compilation is relatively straightforward. On a Bash terminal 
     make
 
 From here, you simply follow the instructions in the CMake terminal. The default options should be sufficient for getting started.
+
+
+# Structure of OOPS
+Every OOPS program must have the following components:
+* A `Domain` object, which defines the space for your problem.
+* One or more `Grid` objects, which subdivide a `Domain` into discrete points for numerical calculation.
+* A `Solver` object, such as `RK4`, which will numerically solve any system of differential equations fed into it.
+* An `ODE` object, which provides the righthand side for a system of ODEs (such as PDEs discretized with finite-difference methods), boundary conditions, and initial conditions.
+* An `Interpolator` object, which tells `ODE` how to transfer data between neighboring `Grid` objects.
+
+More complex codes will almost certainly use custom `Parameters` objects and their corresponding `ParamParser` objects, but these are not strictly required.
