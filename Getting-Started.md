@@ -1,5 +1,5 @@
 # Assumptions of Knowledge
-OOPS is really intended for beginners in scientific computing, but everyone comes in with a slightly different level of experience. Therefore, it's worthwhile to take a moment to mention what OOPS does and doesn't assume someone knows about C++ and numerical methods.
+OOPS is really intended for beginners in scientific computing, but everyone comes in with a slightly different level of experience. Therefore, it's worthwhile to take a moment to mention what the OOPS documentation does and doesn't assume someone knows about C++ and numerical methods.
 
 **C++ and Object-Oriented Programming:**
 * Must Know:
