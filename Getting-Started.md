@@ -7,13 +7,14 @@ Some optional features may have additional system requirements:
 * SDF output requires the [RNPL library](http://laplace.physics.ubc.ca/Group/Software.html). This package is very old and notoriously difficult to install on modern computers, but it has been successfully compiled on modern versions of Ubuntu (native and via the Windows Subsystem for Linux, albeit with some issues) and RHEL.
 * The `plotData.py` script requires the Matplotlib and NumPy packages.
 
-Because OOPS has so few external dependencies, it should theoretically be able to run on Windows, Linux, or MacOS, although some features (like SDF output) are not guaranteed to be compatible.
+Because OOPS has so few external dependencies, it should theoretically be able to run on Windows, Linux, or MacOS, although some features (like SDF output) are not guaranteed to be compatible. Instructions are provided for a generic command line installation via Make, though the use of CMake should make it possible to generate build files for other systems, too.
 
 # Compiling
-Because of CMake, compilation is relatively straightforward. On a Bash terminal, it might look something like the following:
+Because of CMake, compilation is relatively straightforward. On a Bash terminal using Unix Makefiles, it might look something like the following:
 
     cd <OOPS directory>
     mkdir build
     ccmake ../
+    make
 
 From here, you simply follow the instructions in the CMake terminal. The default options should be sufficient for getting started.
