@@ -39,9 +39,8 @@ Because of CMake, compilation is relatively straightforward. On a Bash terminal 
     cd <OOPS directory>
     mkdir build
     ccmake ../
-    make
 
-From here, you simply follow the instructions in the CMake terminal. The default options should be sufficient for getting started.
+From here, you simply follow the instructions in the CMake terminal, then run `make` when you're done. The default options should be sufficient for getting started.
 
 
 # Structure of OOPS
